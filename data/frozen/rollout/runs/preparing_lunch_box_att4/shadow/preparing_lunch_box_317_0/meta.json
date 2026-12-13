@@ -1,0 +1,389 @@
+{
+ "task": "preparing_lunch_box",
+ "instance_id": 317,
+ "rollout_id": 0,
+ "episode": "preparing_lunch_box_317_0",
+ "start_utc": "2026-12-08T08:43:28Z",
+ "host": "gn-15-35-00",
+ "pid": 1933328,
+ "slurm_job_id": "15807447",
+ "cuda_visible_devices": "2",
+ "argv": [
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/shadow_eval.py",
+  "--task-name",
+  "preparing_lunch_box",
+  "--mode",
+  "public_test",
+  "--policy",
+  "websocket",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "42361",
+  "--env-wrapper",
+  "omnigibson.eval.wrappers.RGBDFullResWrapper",
+  "--robot-config",
+  "/behavior-src/OmniGibson/omnigibson/eval/r1pro.yaml",
+  "--instance-indices",
+  "16",
+  "--write-video",
+  "--output-dir",
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/runs/preparing_lunch_box_att4"
+ ],
+ "prompt": "Put both apple halves, the club sandwich, and the chocolate chip cookie from the chopping board on the kitchen countertop into the packing box on the countertop. Then take the bottle of tea out of the refrigerator, put it into the same box, and close the refrigerator when you're done.",
+ "knobs": {
+  "frame_every": 3,
+  "state_every": 1,
+  "wrist": true,
+  "jpeg_quality": 90,
+  "predicates_path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/predicates.json"
+ },
+ "step_semantics": "t = env steps completed in this episode (1-based, same counter as eval.py 'steps'); the record at t holds the action applied at t and the observation/truth AFTER it",
+ "atoms": [
+  {
+   "key": "open(electric_refrigerator.n.01_1)",
+   "pred": "open",
+   "args": [
+    "electric_refrigerator.n.01_1"
+   ],
+   "objects": [
+    "fridge_dszchb_0"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(half__apple.n.01_1,packing_box.n.02_1)",
+   "pred": "inside",
+   "args": [
+    "half__apple.n.01_1",
+    "packing_box.n.02_1"
+   ],
+   "objects": [
+    "half_apple_213",
+    "packing_box_210"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(half__apple.n.01_2,packing_box.n.02_1)",
+   "pred": "inside",
+   "args": [
+    "half__apple.n.01_2",
+    "packing_box.n.02_1"
+   ],
+   "objects": [
+    "half_apple_212",
+    "packing_box_210"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(club_sandwich.n.01_1,packing_box.n.02_1)",
+   "pred": "inside",
+   "args": [
+    "club_sandwich.n.01_1",
+    "packing_box.n.02_1"
+   ],
+   "objects": [
+    "club_sandwich_209",
+    "packing_box_210"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(chocolate_chip_cookie.n.01_1,packing_box.n.02_1)",
+   "pred": "inside",
+   "args": [
+    "chocolate_chip_cookie.n.01_1",
+    "packing_box.n.02_1"
+   ],
+   "objects": [
+    "chocolate_chip_cookie_207",
+    "packing_box_210"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(bottle__of__tea.n.01_1,packing_box.n.02_1)",
+   "pred": "inside",
+   "args": [
+    "bottle__of__tea.n.01_1",
+    "packing_box.n.02_1"
+   ],
+   "objects": [
+    "bottle_of_tea_208",
+    "packing_box_210"
+   ],
+   "status": "ok"
+  }
+ ],
+ "pose_objects": {
+  "packing_box.n.02_1": {
+   "name": "packing_box_210",
+   "category": "packing_box",
+   "model": "cjhskr",
+   "scale": [
+    0.59957,
+    0.60283,
+    0.58947
+   ],
+   "joint_limits": {}
+  },
+  "electric_refrigerator.n.01_1": {
+   "name": "fridge_dszchb_0",
+   "category": "fridge",
+   "model": "dszchb",
+   "scale": [
+    1.02916,
+    0.96167,
+    1.02116
+   ],
+   "joint_limits": {
+    "j_link_0": [
+     0.0,
+     2.094395160675049
+    ]
+   }
+  },
+  "half__apple.n.01_1": {
+   "name": "half_apple_213",
+   "category": "half_apple",
+   "model": "qusmpx",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  },
+  "half__apple.n.01_2": {
+   "name": "half_apple_212",
+   "category": "half_apple",
+   "model": "qusmpx",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  },
+  "club_sandwich.n.01_1": {
+   "name": "club_sandwich_209",
+   "category": "club_sandwich",
+   "model": "ablfyd",
+   "scale": [
+    0.74351,
+    0.74737,
+    0.7076
+   ],
+   "joint_limits": {}
+  },
+  "chocolate_chip_cookie.n.01_1": {
+   "name": "chocolate_chip_cookie_207",
+   "category": "chocolate_chip_cookie",
+   "model": "xprsse",
+   "scale": [
+    1.25233,
+    1.25523,
+    2.9883
+   ],
+   "joint_limits": {}
+  },
+  "bottle__of__tea.n.01_1": {
+   "name": "bottle_of_tea_208",
+   "category": "bottle_of_tea",
+   "model": "iladfg",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  }
+ },
+ "cameras": {
+  "head": {
+   "obs_key": "robot_r1::robot_r1:zed_link:Camera:0::rgb",
+   "image_height": 720.0,
+   "image_width": 720.0,
+   "horizontal_aperture": 40.0,
+   "focal_length": 17.0,
+   "K": [
+    306.00001,
+    0.0,
+    360.0,
+    0.0,
+    306.00001,
+    360.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "cameraProjection": [
+    0.85000002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.85000002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0
+   ],
+   "renderProductResolution": [
+    720.0,
+    720.0
+   ]
+  },
+  "left_wrist": {
+   "obs_key": "robot_r1::robot_r1:left_realsense_link:Camera:0::rgb",
+   "image_height": 480.0,
+   "image_width": 480.0,
+   "horizontal_aperture": 20.9950008392334,
+   "focal_length": 17.0,
+   "K": [
+    388.66395,
+    0.0,
+    240.0,
+    0.0,
+    388.66395,
+    240.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "cameraProjection": [
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0
+   ],
+   "renderProductResolution": [
+    480.0,
+    480.0
+   ]
+  },
+  "right_wrist": {
+   "obs_key": "robot_r1::robot_r1:right_realsense_link:Camera:0::rgb",
+   "image_height": 480.0,
+   "image_width": 480.0,
+   "horizontal_aperture": 20.9950008392334,
+   "focal_length": 17.0,
+   "K": [
+    388.66395,
+    0.0,
+    240.0,
+    0.0,
+    388.66395,
+    240.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "cameraProjection": [
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0
+   ],
+   "renderProductResolution": [
+    480.0,
+    480.0
+   ]
+  }
+ },
+ "goal_conditions": {
+  "n_options": 1,
+  "option0": [
+   [
+    [
+     [
+      "inside",
+      "half__apple.n.01_1",
+      "packing_box.n.02_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "half__apple.n.01_2",
+      "packing_box.n.02_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "club_sandwich.n.01_1",
+      "packing_box.n.02_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "chocolate_chip_cookie.n.01_1",
+      "packing_box.n.02_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "bottle__of__tea.n.01_1",
+      "packing_box.n.02_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "not",
+      [
+       "open",
+       "electric_refrigerator.n.01_1"
+      ]
+     ]
+    ]
+   ]
+  ]
+ },
+ "server_metadata": null,
+ "robot": "robot_r1"
+}

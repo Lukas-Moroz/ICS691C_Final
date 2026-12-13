@@ -1,0 +1,9 @@
+predicate,tasks,demonstrations,rows,positives,positive_share
+frozen,2,38,54353,6825,0.126
+inside,40,340,165817,48809,0.294
+nextto,2,14,18142,13693,0.755
+ontop,2,14,18142,7418,0.409
+open,25,473,893351,240292,0.269
+toggled_on,6,117,77144,29404,0.381
+touching,2,14,18142,7583,0.418
+under,2,14,18142,163,0.009

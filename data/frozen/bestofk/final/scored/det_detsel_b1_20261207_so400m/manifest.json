@@ -1,0 +1,21 @@
+{
+ "cmd": "score",
+ "table": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/tables/detsel_b1_20261207",
+ "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/features/so400m/07345f179f997348_vis",
+ "classifier": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/classifier_plus_so400m",
+ "out": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/final/scored/det_detsel_b1_20261207_so400m",
+ "thresholds_logit": {
+  "frozen": -27.1083984375,
+  "inside": -1.60654616355896,
+  "nextto": -3.501965045928955,
+  "ontop": -5.83854866027832,
+  "open": -1.3906896114349365,
+  "toggled_on": 4.734375476837158,
+  "touching": -5.089478492736816,
+  "under": -8.636273384094238
+ },
+ "config_id": "A_mlp256_do0.2_wd0.01_ep20",
+ "rows": 12878,
+ "atoms": 784,
+ "episodes": 214
+}

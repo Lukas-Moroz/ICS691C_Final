@@ -1,0 +1,14 @@
+\begin{tabular}{llll}
+\toprule
+Hyperparameter & Values explored & Scale & Selected (so400m / base) \\
+\midrule
+Head & linear; MLP (one hidden layer, ReLU) & categorical & MLP / MLP \\
+Hidden units (MLP) & \{64, 256\} & discrete & 256 / 256 \\
+Dropout (MLP) & \{0.2, 0.5\} & linear & 0.2 / 0.5 \\
+Weight decay (AdamW) & \{$10^{-4}$, $10^{-2}$\} & log & $10^{-2}$ / $10^{-4}$ \\
+Epochs (no early stopping) & \{5, 20\} & discrete & 20 / 20 \\
+Learning rate & fixed 0.001 & - & $10^{-3}$ / $10^{-3}$ \\
+Batch size & fixed 256 & - & 256 / 256 \\
+Image encoder & SigLIP so400m (primary, fixed in advance); base (secondary) & categorical & so400m / base \\
+\bottomrule
+\end{tabular}

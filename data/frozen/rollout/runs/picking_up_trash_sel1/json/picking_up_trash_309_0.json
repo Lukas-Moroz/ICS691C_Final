@@ -1,0 +1,138 @@
+{
+  "task": "picking_up_trash",
+  "instance_id": 309,
+  "rollout_id": 0,
+  "steps": 7902,
+  "success": false,
+  "agent_distance": {
+    "base": 4.01320300374951,
+    "left": 21.34765659036202,
+    "right": 20.436678374007897
+  },
+  "normalized_agent_distance": {
+    "base": 4.036102829801182,
+    "left": 0.49452734801656145,
+    "right": 0.4502444003670772
+  },
+  "q_score": {
+    "final": 0.0,
+    "trajectory": [
+      [
+        300,
+        0.0
+      ],
+      [
+        600,
+        0.0
+      ],
+      [
+        900,
+        0.0
+      ],
+      [
+        1200,
+        0.0
+      ],
+      [
+        1500,
+        0.0
+      ],
+      [
+        1800,
+        0.0
+      ],
+      [
+        2100,
+        0.0
+      ],
+      [
+        2400,
+        0.0
+      ],
+      [
+        2700,
+        0.0
+      ],
+      [
+        3000,
+        0.0
+      ],
+      [
+        3300,
+        0.0
+      ],
+      [
+        3600,
+        0.0
+      ],
+      [
+        3900,
+        0.0
+      ],
+      [
+        4200,
+        0.0
+      ],
+      [
+        4500,
+        0.0
+      ],
+      [
+        4800,
+        0.0
+      ],
+      [
+        5100,
+        0.0
+      ],
+      [
+        5400,
+        0.0
+      ],
+      [
+        5700,
+        0.0
+      ],
+      [
+        6000,
+        0.0
+      ],
+      [
+        6300,
+        0.0
+      ],
+      [
+        6600,
+        0.0
+      ],
+      [
+        6900,
+        0.0
+      ],
+      [
+        7200,
+        0.0
+      ],
+      [
+        7500,
+        0.0
+      ],
+      [
+        7800,
+        0.0
+      ]
+    ]
+  },
+  "time": {
+    "simulator_steps": 7902,
+    "simulator_time": 263.4,
+    "normalized_time": 0.6666350291065553
+  },
+  "shadow": {
+    "episode": "picking_up_trash_309_0",
+    "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/runs/picking_up_trash_sel1/shadow/picking_up_trash_309_0",
+    "steps": 7902,
+    "frames": 7905,
+    "end_reason": "truncated"
+  }
+}

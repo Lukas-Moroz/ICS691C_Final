@@ -1,0 +1,72 @@
+{
+ "selected_by": "SELECTION_RULE.md on dev_sample (train/val pool only)",
+ "selection": {
+  "detector": "owlv2",
+  "tau": 0.01,
+  "pair_rule": "top1",
+  "macro_crop_iou": 0.5275297473776408
+ },
+ "model_id": "google/owlv2-base-patch16-ensemble",
+ "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "snapshot_path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/hf_cache/hub/models--google--owlv2-base-patch16-ensemble/snapshots/cfd3195ba4ea9592eec887ded089f4c08eff231d",
+ "files": {
+  ".gitattributes": {
+   "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+   "size": 1519
+  },
+  "README.md": {
+   "sha256": "7c7426bc5ec939a42d1f96fb093031b6263400cceac4129ebb941a0c8c11b9b9",
+   "size": 4838
+  },
+  "added_tokens.json": {
+   "sha256": "e5dc0da35d20111e8ff3fdfc03682beca23d5f94ed74331bce81786b2636a24f",
+   "size": 67
+  },
+  "config.json": {
+   "sha256": "ba9df8c25a4b8461887dd0a93d9252c9cd84697fe8d49a9d8794ce409af9acb2",
+   "size": 414
+  },
+  "merges.txt": {
+   "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+   "size": 524619
+  },
+  "model.safetensors": {
+   "sha256": "e1e130b9e404cf91a75ad45644c1da9d7fa5284085eecc864266a6923efb99e7",
+   "size": 619918824
+  },
+  "preprocessor_config.json": {
+   "sha256": "cf3e396635b797ee1a464e1b2836e98748f8edac19e89aaa2c93b55ac15b0064",
+   "size": 425
+  },
+  "special_tokens_map.json": {
+   "sha256": "d6e2b9cf664efbad2d22998b8d3da986abcbeed3e0825ad33605c9401f9cf73e",
+   "size": 121
+  },
+  "tokenizer_config.json": {
+   "sha256": "b55cda6198e152ded427c8a9b3faf1cccf27a7fa080697a62f6ff143f511f44f",
+   "size": 1100
+  },
+  "vocab.json": {
+   "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349",
+   "size": 1059962
+  }
+ },
+ "upstream_lfs_sha256_matched": [
+  "model.safetensors"
+ ],
+ "offline_load_verified": true,
+ "cpu_s_per_frame_loadcheck": [
+  13.433866262435913,
+  13.730566263198853
+ ],
+ "prompt_template": "a photo of a {noun}",
+ "score_floor": 0.01,
+ "top_k": 10,
+ "nms_iou": 0.5,
+ "alternative_evaluated": {
+  "model_id": "IDEA-Research/grounding-dino-tiny",
+  "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71"
+ },
+ "overlay": "transformers 4.53.2 / huggingface_hub 0.34.4 / tokenizers 0.21.1 / sentencepiece 0.2.0 (env.sh)",
+ "env_sh": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/grounding/env.sh"
+}

@@ -1,0 +1,20 @@
+{
+ "table": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/tables/toys_new_20261208",
+ "features": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/score/features/base/be437806427ba275_vis",
+ "classifier": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/classifier_plus_base",
+ "out": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/bestofk/final/scored/oracle_toys_new_20261208_base",
+ "thresholds_logit": {
+  "frozen": -20.658710479736328,
+  "inside": -1.216186285018921,
+  "nextto": -19.162317276000977,
+  "ontop": -3.4672794342041016,
+  "open": -1.6359484195709229,
+  "toggled_on": 9.826210975646973,
+  "touching": -1.7879459857940674,
+  "under": -6.197375774383545
+ },
+ "config_id": "A_mlp256_do0.5_wd0.0001_ep20",
+ "rows": 4603,
+ "atoms": 180,
+ "episodes": 30
+}

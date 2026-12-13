@@ -1,0 +1,12 @@
+# Analysis tier: conda env create -f environment.yml && conda activate bok-ics691c && bash scripts/reproduce.sh
+name: bok-ics691c
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy==1.26.4
+      - pandas==2.3.3
+      - pyarrow==22.0.0
+      - matplotlib==3.9.2

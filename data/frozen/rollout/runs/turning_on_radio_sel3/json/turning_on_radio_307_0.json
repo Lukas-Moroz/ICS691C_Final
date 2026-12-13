@@ -1,0 +1,74 @@
+{
+  "task": "turning_on_radio",
+  "instance_id": 307,
+  "rollout_id": 0,
+  "steps": 3225,
+  "success": false,
+  "agent_distance": {
+    "base": 0.6753519025992887,
+    "left": 11.7239956236117,
+    "right": 15.183786865563889
+  },
+  "normalized_agent_distance": {
+    "base": 8.433381142600188,
+    "left": 0.2778830788232902,
+    "right": 0.2682137227068326
+  },
+  "q_score": {
+    "final": 0.0,
+    "trajectory": [
+      [
+        300,
+        0.0
+      ],
+      [
+        600,
+        0.0
+      ],
+      [
+        900,
+        0.0
+      ],
+      [
+        1200,
+        0.0
+      ],
+      [
+        1500,
+        0.0
+      ],
+      [
+        1800,
+        0.0
+      ],
+      [
+        2100,
+        0.0
+      ],
+      [
+        2400,
+        0.0
+      ],
+      [
+        2700,
+        0.0
+      ],
+      [
+        3000,
+        0.0
+      ]
+    ]
+  },
+  "time": {
+    "simulator_steps": 3225,
+    "simulator_time": 107.5,
+    "normalized_time": 0.6665550387596899
+  },
+  "shadow": {
+    "episode": "turning_on_radio_307_0",
+    "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/runs/turning_on_radio_sel3/shadow/turning_on_radio_307_0",
+    "steps": 3225,
+    "frames": 3228,
+    "end_reason": "truncated"
+  }
+}

@@ -1,0 +1,205 @@
+{
+ "task": "turning_on_radio",
+ "instance_id": 305,
+ "rollout_id": 0,
+ "episode": "turning_on_radio_305_0",
+ "start_utc": "2026-12-02T02:33:38Z",
+ "host": "gn-16-30-00",
+ "pid": 1151602,
+ "slurm_job_id": "15711147",
+ "cuda_visible_devices": "0",
+ "argv": [
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/shadow_eval.py",
+  "--task-name",
+  "turning_on_radio",
+  "--mode",
+  "public_test",
+  "--policy",
+  "websocket",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "22941",
+  "--env-wrapper",
+  "omnigibson.eval.wrappers.RGBDFullResWrapper",
+  "--robot-config",
+  "/behavior-src/OmniGibson/omnigibson/eval/r1pro.yaml",
+  "--instance-indices",
+  "4",
+  "--write-video",
+  "--output-dir",
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/runs/turning_on_radio_sel5"
+ ],
+ "prompt": "Turn on the radio receiver that's on the table in the living room.",
+ "knobs": {
+  "frame_every": 3,
+  "state_every": 1,
+  "wrist": true,
+  "jpeg_quality": 90,
+  "predicates_path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/predicates.json"
+ },
+ "step_semantics": "t = env steps completed in this episode (1-based, same counter as eval.py 'steps'); the record at t holds the action applied at t and the observation/truth AFTER it",
+ "atoms": [
+  {
+   "key": "toggled_on(radio_receiver.n.01_1)",
+   "pred": "toggled_on",
+   "args": [
+    "radio_receiver.n.01_1"
+   ],
+   "objects": [
+    "radio_89"
+   ],
+   "status": "ok"
+  }
+ ],
+ "pose_objects": {
+  "radio_receiver.n.01_1": {
+   "name": "radio_89",
+   "category": "radio",
+   "model": "wxnicr",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  }
+ },
+ "cameras": {
+  "head": {
+   "obs_key": "robot_r1::robot_r1:zed_link:Camera:0::rgb",
+   "image_height": 720.0,
+   "image_width": 720.0,
+   "horizontal_aperture": 40.0,
+   "focal_length": 17.0,
+   "K": [
+    306.00001,
+    0.0,
+    360.0,
+    0.0,
+    306.00001,
+    360.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "cameraProjection": [
+    0.85000002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.85000002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0
+   ],
+   "renderProductResolution": [
+    720.0,
+    720.0
+   ]
+  },
+  "left_wrist": {
+   "obs_key": "robot_r1::robot_r1:left_realsense_link:Camera:0::rgb",
+   "image_height": 480.0,
+   "image_width": 480.0,
+   "horizontal_aperture": 20.9950008392334,
+   "focal_length": 17.0,
+   "K": [
+    388.66395,
+    0.0,
+    240.0,
+    0.0,
+    388.66395,
+    240.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "cameraProjection": [
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0
+   ],
+   "renderProductResolution": [
+    480.0,
+    480.0
+   ]
+  },
+  "right_wrist": {
+   "obs_key": "robot_r1::robot_r1:right_realsense_link:Camera:0::rgb",
+   "image_height": 480.0,
+   "image_width": 480.0,
+   "horizontal_aperture": 20.9950008392334,
+   "focal_length": 17.0,
+   "K": [
+    388.66395,
+    0.0,
+    240.0,
+    0.0,
+    388.66395,
+    240.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "cameraProjection": [
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0
+   ],
+   "renderProductResolution": [
+    480.0,
+    480.0
+   ]
+  }
+ },
+ "goal_conditions": {
+  "n_options": 1,
+  "option0": [
+   [
+    [
+     [
+      "toggled_on",
+      "radio_receiver.n.01_1"
+     ]
+    ]
+   ]
+  ]
+ },
+ "server_metadata": null,
+ "robot": "robot_r1"
+}

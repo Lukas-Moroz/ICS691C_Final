@@ -1,0 +1,11 @@
+{
+ "tasks": 56,
+ "demonstrations": 795,
+ "frames": 735780,
+ "rows": 1263233,
+ "positives": 354187,
+ "house_scenes": 6,
+ "excluded_occluded_or_not_visible": 227003,
+ "excluded_unlabelled": 146,
+ "not_in_training_split": 110046
+}

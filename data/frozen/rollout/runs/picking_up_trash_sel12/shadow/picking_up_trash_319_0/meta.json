@@ -1,0 +1,285 @@
+{
+ "task": "picking_up_trash",
+ "instance_id": 319,
+ "rollout_id": 0,
+ "episode": "picking_up_trash_319_0",
+ "start_utc": "2026-12-02T13:56:24Z",
+ "host": "gn-16-26-00",
+ "pid": 2399247,
+ "slurm_job_id": "15719973",
+ "cuda_visible_devices": "0",
+ "argv": [
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/shadow_eval.py",
+  "--task-name",
+  "picking_up_trash",
+  "--mode",
+  "public_test",
+  "--policy",
+  "websocket",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "39461",
+  "--env-wrapper",
+  "omnigibson.eval.wrappers.RGBDFullResWrapper",
+  "--robot-config",
+  "/behavior-src/OmniGibson/omnigibson/eval/r1pro.yaml",
+  "--instance-indices",
+  "18",
+  "--write-video",
+  "--output-dir",
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/runs/picking_up_trash_sel12"
+ ],
+ "prompt": "Put the three can of soda from the living room inside the tash can in the kitchen.",
+ "knobs": {
+  "frame_every": 3,
+  "state_every": 1,
+  "wrist": true,
+  "jpeg_quality": 90,
+  "predicates_path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/predicates.json"
+ },
+ "step_semantics": "t = env steps completed in this episode (1-based, same counter as eval.py 'steps'); the record at t holds the action applied at t and the observation/truth AFTER it",
+ "atoms": [
+  {
+   "key": "inside(can__of__soda.n.01_1,ashcan.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "can__of__soda.n.01_1",
+    "ashcan.n.01_1"
+   ],
+   "objects": [
+    "can_of_soda_115",
+    "trash_can_116"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(can__of__soda.n.01_2,ashcan.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "can__of__soda.n.01_2",
+    "ashcan.n.01_1"
+   ],
+   "objects": [
+    "can_of_soda_114",
+    "trash_can_116"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(can__of__soda.n.01_3,ashcan.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "can__of__soda.n.01_3",
+    "ashcan.n.01_1"
+   ],
+   "objects": [
+    "can_of_soda_113",
+    "trash_can_116"
+   ],
+   "status": "ok"
+  }
+ ],
+ "pose_objects": {
+  "ashcan.n.01_1": {
+   "name": "trash_can_116",
+   "category": "trash_can",
+   "model": "wkxtxh",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  },
+  "can__of__soda.n.01_1": {
+   "name": "can_of_soda_115",
+   "category": "can_of_soda",
+   "model": "itolcg",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  },
+  "can__of__soda.n.01_2": {
+   "name": "can_of_soda_114",
+   "category": "can_of_soda",
+   "model": "itolcg",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  },
+  "can__of__soda.n.01_3": {
+   "name": "can_of_soda_113",
+   "category": "can_of_soda",
+   "model": "lugwcz",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  }
+ },
+ "cameras": {
+  "head": {
+   "obs_key": "robot_r1::robot_r1:zed_link:Camera:0::rgb",
+   "image_height": 720.0,
+   "image_width": 720.0,
+   "horizontal_aperture": 40.0,
+   "focal_length": 17.0,
+   "K": [
+    306.00001,
+    0.0,
+    360.0,
+    0.0,
+    306.00001,
+    360.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "cameraProjection": [
+    0.85000002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.85000002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0
+   ],
+   "renderProductResolution": [
+    720.0,
+    720.0
+   ]
+  },
+  "left_wrist": {
+   "obs_key": "robot_r1::robot_r1:left_realsense_link:Camera:0::rgb",
+   "image_height": 480.0,
+   "image_width": 480.0,
+   "horizontal_aperture": 20.9950008392334,
+   "focal_length": 17.0,
+   "K": [
+    388.66395,
+    0.0,
+    240.0,
+    0.0,
+    388.66395,
+    240.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "cameraProjection": [
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0
+   ],
+   "renderProductResolution": [
+    480.0,
+    480.0
+   ]
+  },
+  "right_wrist": {
+   "obs_key": "robot_r1::robot_r1:right_realsense_link:Camera:0::rgb",
+   "image_height": 480.0,
+   "image_width": 480.0,
+   "horizontal_aperture": 20.9950008392334,
+   "focal_length": 17.0,
+   "K": [
+    388.66395,
+    0.0,
+    240.0,
+    0.0,
+    388.66395,
+    240.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "cameraProjection": [
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0
+   ],
+   "renderProductResolution": [
+    480.0,
+    480.0
+   ]
+  }
+ },
+ "goal_conditions": {
+  "n_options": 1,
+  "option0": [
+   [
+    [
+     [
+      "inside",
+      "can__of__soda.n.01_1",
+      "ashcan.n.01_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "can__of__soda.n.01_3",
+      "ashcan.n.01_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "can__of__soda.n.01_2",
+      "ashcan.n.01_1"
+     ]
+    ]
+   ]
+  ]
+ },
+ "server_metadata": null,
+ "robot": "robot_r1"
+}

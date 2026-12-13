@@ -1,0 +1,18 @@
+# Package versions inside the BEHAVIOR-1K / OmniGibson Apptainer container used for stages 1-7 on KOA
+# (recorded by the feature-extraction job; Python 3.11.16, CUDA 12.8). Stage 1 and 4 also need the
+# BEHAVIOR-1K repository (OmniGibson, BDDL) and Isaac Sim, which the container provides.
+torch==2.7.0
+torchvision==0.22.0
+transformers==4.53.2
+tokenizers==0.21.1
+huggingface-hub==0.34.4
+safetensors==0.8.0
+sentencepiece==0.2.0
+numpy==1.26.0
+pandas==2.3.3
+pyarrow==25.0.1
+scipy==1.15.3
+h5py==3.16.0
+pillow==11.3.0
+av==15.1.0
+matplotlib==3.10.3

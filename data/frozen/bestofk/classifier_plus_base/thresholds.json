@@ -1,0 +1,201 @@
+{
+  "config_id": "A_mlp256_do0.5_wd0.0001_ep20",
+  "folds": 10,
+  "folds_info": [
+    {
+      "fold": 0,
+      "held_tasks": [
+        12,
+        21,
+        41,
+        59,
+        77,
+        80
+      ],
+      "pred_rows": 98755,
+      "seconds": 628.4,
+      "train_rows": 1164478
+    },
+    {
+      "fold": 1,
+      "held_tasks": [
+        17,
+        43,
+        49,
+        67,
+        70,
+        92
+      ],
+      "pred_rows": 311839,
+      "seconds": 436.1,
+      "train_rows": 951394
+    },
+    {
+      "fold": 2,
+      "held_tasks": [
+        20,
+        27,
+        29,
+        40,
+        68,
+        71
+      ],
+      "pred_rows": 41000,
+      "seconds": 652.9,
+      "train_rows": 1222233
+    },
+    {
+      "fold": 3,
+      "held_tasks": [
+        2,
+        14,
+        19,
+        55,
+        81,
+        97
+      ],
+      "pred_rows": 78413,
+      "seconds": 618.7,
+      "train_rows": 1184820
+    },
+    {
+      "fold": 4,
+      "held_tasks": [
+        8,
+        24,
+        25,
+        30,
+        42,
+        54
+      ],
+      "pred_rows": 177240,
+      "seconds": 548.8,
+      "train_rows": 1085993
+    },
+    {
+      "fold": 5,
+      "held_tasks": [
+        3,
+        26,
+        45,
+        48,
+        51,
+        73
+      ],
+      "pred_rows": 187005,
+      "seconds": 565.5,
+      "train_rows": 1076228
+    },
+    {
+      "fold": 6,
+      "held_tasks": [
+        1,
+        4,
+        46,
+        66,
+        91
+      ],
+      "pred_rows": 87357,
+      "seconds": 608.9,
+      "train_rows": 1175876
+    },
+    {
+      "fold": 7,
+      "held_tasks": [
+        13,
+        61,
+        62,
+        95,
+        99
+      ],
+      "pred_rows": 49068,
+      "seconds": 619.4,
+      "train_rows": 1214165
+    },
+    {
+      "fold": 8,
+      "held_tasks": [
+        6,
+        50,
+        56,
+        64,
+        94
+      ],
+      "pred_rows": 112818,
+      "seconds": 547.0,
+      "train_rows": 1150415
+    },
+    {
+      "fold": 9,
+      "held_tasks": [
+        0,
+        7,
+        47,
+        72,
+        90
+      ],
+      "pred_rows": 119738,
+      "seconds": 573.8,
+      "train_rows": 1143495
+    }
+  ],
+  "per_predicate": {
+    "frozen": {
+      "pooled_oof_bacc": 0.510673046865607,
+      "positives": 6825,
+      "rows": 54353,
+      "tasks": 2,
+      "threshold_logit": -20.658710479736328
+    },
+    "inside": {
+      "pooled_oof_bacc": 0.7615629952431222,
+      "positives": 48809,
+      "rows": 165817,
+      "tasks": 40,
+      "threshold_logit": -1.216186285018921
+    },
+    "nextto": {
+      "pooled_oof_bacc": 0.5259685804814981,
+      "positives": 13693,
+      "rows": 18142,
+      "tasks": 2,
+      "threshold_logit": -19.162317276000977
+    },
+    "ontop": {
+      "pooled_oof_bacc": 0.5180980334637694,
+      "positives": 7418,
+      "rows": 18142,
+      "tasks": 2,
+      "threshold_logit": -3.4672794342041016
+    },
+    "open": {
+      "pooled_oof_bacc": 0.8893358506171831,
+      "positives": 240292,
+      "rows": 893351,
+      "tasks": 25,
+      "threshold_logit": -1.6359484195709229
+    },
+    "toggled_on": {
+      "pooled_oof_bacc": 0.5759445733723976,
+      "positives": 29404,
+      "rows": 77144,
+      "tasks": 6,
+      "threshold_logit": 9.826210975646973
+    },
+    "touching": {
+      "pooled_oof_bacc": 0.5178111920287849,
+      "positives": 7583,
+      "rows": 18142,
+      "tasks": 2,
+      "threshold_logit": -1.7879459857940674
+    },
+    "under": {
+      "pooled_oof_bacc": 0.6452161127313836,
+      "positives": 163,
+      "rows": 18142,
+      "tasks": 2,
+      "threshold_logit": -6.197375774383545
+    }
+  },
+  "rule": "pooled out-of-task demo predictions (task-grouped folds), max balanced accuracy"
+}

@@ -1,0 +1,138 @@
+{
+  "task": "picking_up_trash",
+  "instance_id": 312,
+  "rollout_id": 0,
+  "steps": 7902,
+  "success": false,
+  "agent_distance": {
+    "base": 5.986815629297553,
+    "left": 25.89948332025233,
+    "right": 23.966337027406553
+  },
+  "normalized_agent_distance": {
+    "base": 2.705561855075954,
+    "left": 0.4076143091142232,
+    "right": 0.3839343488109043
+  },
+  "q_score": {
+    "final": 0.3333333333333333,
+    "trajectory": [
+      [
+        300,
+        0.0
+      ],
+      [
+        600,
+        0.0
+      ],
+      [
+        900,
+        0.0
+      ],
+      [
+        1200,
+        0.0
+      ],
+      [
+        1500,
+        0.0
+      ],
+      [
+        1800,
+        0.0
+      ],
+      [
+        2100,
+        0.0
+      ],
+      [
+        2400,
+        0.0
+      ],
+      [
+        2700,
+        0.0
+      ],
+      [
+        3000,
+        0.0
+      ],
+      [
+        3300,
+        0.0
+      ],
+      [
+        3600,
+        0.0
+      ],
+      [
+        3900,
+        0.0
+      ],
+      [
+        4200,
+        0.0
+      ],
+      [
+        4500,
+        0.0
+      ],
+      [
+        4800,
+        0.0
+      ],
+      [
+        5100,
+        0.0
+      ],
+      [
+        5400,
+        0.0
+      ],
+      [
+        5700,
+        0.0
+      ],
+      [
+        6000,
+        0.0
+      ],
+      [
+        6300,
+        0.0
+      ],
+      [
+        6600,
+        0.0
+      ],
+      [
+        6900,
+        0.3333333333333333
+      ],
+      [
+        7200,
+        0.3333333333333333
+      ],
+      [
+        7500,
+        0.3333333333333333
+      ],
+      [
+        7800,
+        0.3333333333333333
+      ]
+    ]
+  },
+  "time": {
+    "simulator_steps": 7902,
+    "simulator_time": 263.4,
+    "normalized_time": 0.6666350291065553
+  },
+  "shadow": {
+    "episode": "picking_up_trash_312_0",
+    "dir": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/runs/picking_up_trash_sel11/shadow/picking_up_trash_312_0",
+    "steps": 7902,
+    "frames": 7905,
+    "end_reason": "truncated"
+  }
+}

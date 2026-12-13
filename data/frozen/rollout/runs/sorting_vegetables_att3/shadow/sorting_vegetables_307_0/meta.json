@@ -1,0 +1,975 @@
+{
+ "task": "sorting_vegetables",
+ "instance_id": 307,
+ "rollout_id": 0,
+ "episode": "sorting_vegetables_307_0",
+ "start_utc": "2026-12-09T05:55:02Z",
+ "host": "gn-15-35-00",
+ "pid": 2420966,
+ "slurm_job_id": "15812603",
+ "cuda_visible_devices": "2",
+ "argv": [
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/shadow_eval.py",
+  "--task-name",
+  "sorting_vegetables",
+  "--mode",
+  "public_test",
+  "--policy",
+  "websocket",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "40161",
+  "--env-wrapper",
+  "omnigibson.eval.wrappers.RGBDFullResWrapper",
+  "--robot-config",
+  "/behavior-src/OmniGibson/omnigibson/eval/r1pro.yaml",
+  "--instance-indices",
+  "6",
+  "--write-video",
+  "--output-dir",
+  "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/runs/sorting_vegetables_att3"
+ ],
+ "prompt": "Sort the vegetables from the two wicker baskets on the kitchen floor into the mixing bowls on the kitchen countertop: put all three bok choy and all three Vidalia onions together into one mixing bowl; put both leeks and both broccoli together into a second mixing bowl; and put all three sweet corn into a third mixing bowl.",
+ "knobs": {
+  "frame_every": 3,
+  "state_every": 1,
+  "wrist": true,
+  "jpeg_quality": 90,
+  "predicates_path": "/mnt/lustre/koa/scratch/lmoroz/BEHAVIOR-1K-lukas-testing/predicate_classifier/verifier_v2/rollout/predicates.json"
+ },
+ "step_semantics": "t = env steps completed in this episode (1-based, same counter as eval.py 'steps'); the record at t holds the action applied at t and the observation/truth AFTER it",
+ "atoms": [
+  {
+   "key": "inside(bok_choy.n.02_1,mixing_bowl.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "bok_choy.n.02_1",
+    "mixing_bowl.n.01_1"
+   ],
+   "objects": [
+    "bok_choy_219",
+    "mixing_bowl_224"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(bok_choy.n.02_1,mixing_bowl.n.01_2)",
+   "pred": "inside",
+   "args": [
+    "bok_choy.n.02_1",
+    "mixing_bowl.n.01_2"
+   ],
+   "objects": [
+    "bok_choy_219",
+    "mixing_bowl_223"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(bok_choy.n.02_1,mixing_bowl.n.01_3)",
+   "pred": "inside",
+   "args": [
+    "bok_choy.n.02_1",
+    "mixing_bowl.n.01_3"
+   ],
+   "objects": [
+    "bok_choy_219",
+    "mixing_bowl_222"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(bok_choy.n.02_2,mixing_bowl.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "bok_choy.n.02_2",
+    "mixing_bowl.n.01_1"
+   ],
+   "objects": [
+    "bok_choy_218",
+    "mixing_bowl_224"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(bok_choy.n.02_2,mixing_bowl.n.01_2)",
+   "pred": "inside",
+   "args": [
+    "bok_choy.n.02_2",
+    "mixing_bowl.n.01_2"
+   ],
+   "objects": [
+    "bok_choy_218",
+    "mixing_bowl_223"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(bok_choy.n.02_2,mixing_bowl.n.01_3)",
+   "pred": "inside",
+   "args": [
+    "bok_choy.n.02_2",
+    "mixing_bowl.n.01_3"
+   ],
+   "objects": [
+    "bok_choy_218",
+    "mixing_bowl_222"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(bok_choy.n.02_3,mixing_bowl.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "bok_choy.n.02_3",
+    "mixing_bowl.n.01_1"
+   ],
+   "objects": [
+    "bok_choy_217",
+    "mixing_bowl_224"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(bok_choy.n.02_3,mixing_bowl.n.01_2)",
+   "pred": "inside",
+   "args": [
+    "bok_choy.n.02_3",
+    "mixing_bowl.n.01_2"
+   ],
+   "objects": [
+    "bok_choy_217",
+    "mixing_bowl_223"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(bok_choy.n.02_3,mixing_bowl.n.01_3)",
+   "pred": "inside",
+   "args": [
+    "bok_choy.n.02_3",
+    "mixing_bowl.n.01_3"
+   ],
+   "objects": [
+    "bok_choy_217",
+    "mixing_bowl_222"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(vidalia_onion.n.01_1,mixing_bowl.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "vidalia_onion.n.01_1",
+    "mixing_bowl.n.01_1"
+   ],
+   "objects": [
+    "vidalia_onion_216",
+    "mixing_bowl_224"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(vidalia_onion.n.01_1,mixing_bowl.n.01_2)",
+   "pred": "inside",
+   "args": [
+    "vidalia_onion.n.01_1",
+    "mixing_bowl.n.01_2"
+   ],
+   "objects": [
+    "vidalia_onion_216",
+    "mixing_bowl_223"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(vidalia_onion.n.01_1,mixing_bowl.n.01_3)",
+   "pred": "inside",
+   "args": [
+    "vidalia_onion.n.01_1",
+    "mixing_bowl.n.01_3"
+   ],
+   "objects": [
+    "vidalia_onion_216",
+    "mixing_bowl_222"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(vidalia_onion.n.01_2,mixing_bowl.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "vidalia_onion.n.01_2",
+    "mixing_bowl.n.01_1"
+   ],
+   "objects": [
+    "vidalia_onion_215",
+    "mixing_bowl_224"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(vidalia_onion.n.01_2,mixing_bowl.n.01_2)",
+   "pred": "inside",
+   "args": [
+    "vidalia_onion.n.01_2",
+    "mixing_bowl.n.01_2"
+   ],
+   "objects": [
+    "vidalia_onion_215",
+    "mixing_bowl_223"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(vidalia_onion.n.01_2,mixing_bowl.n.01_3)",
+   "pred": "inside",
+   "args": [
+    "vidalia_onion.n.01_2",
+    "mixing_bowl.n.01_3"
+   ],
+   "objects": [
+    "vidalia_onion_215",
+    "mixing_bowl_222"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(vidalia_onion.n.01_3,mixing_bowl.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "vidalia_onion.n.01_3",
+    "mixing_bowl.n.01_1"
+   ],
+   "objects": [
+    "vidalia_onion_214",
+    "mixing_bowl_224"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(vidalia_onion.n.01_3,mixing_bowl.n.01_2)",
+   "pred": "inside",
+   "args": [
+    "vidalia_onion.n.01_3",
+    "mixing_bowl.n.01_2"
+   ],
+   "objects": [
+    "vidalia_onion_214",
+    "mixing_bowl_223"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(vidalia_onion.n.01_3,mixing_bowl.n.01_3)",
+   "pred": "inside",
+   "args": [
+    "vidalia_onion.n.01_3",
+    "mixing_bowl.n.01_3"
+   ],
+   "objects": [
+    "vidalia_onion_214",
+    "mixing_bowl_222"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(leek.n.02_1,mixing_bowl.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "leek.n.02_1",
+    "mixing_bowl.n.01_1"
+   ],
+   "objects": [
+    "leek_208",
+    "mixing_bowl_224"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(leek.n.02_1,mixing_bowl.n.01_2)",
+   "pred": "inside",
+   "args": [
+    "leek.n.02_1",
+    "mixing_bowl.n.01_2"
+   ],
+   "objects": [
+    "leek_208",
+    "mixing_bowl_223"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(leek.n.02_1,mixing_bowl.n.01_3)",
+   "pred": "inside",
+   "args": [
+    "leek.n.02_1",
+    "mixing_bowl.n.01_3"
+   ],
+   "objects": [
+    "leek_208",
+    "mixing_bowl_222"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(leek.n.02_2,mixing_bowl.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "leek.n.02_2",
+    "mixing_bowl.n.01_1"
+   ],
+   "objects": [
+    "leek_207",
+    "mixing_bowl_224"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(leek.n.02_2,mixing_bowl.n.01_2)",
+   "pred": "inside",
+   "args": [
+    "leek.n.02_2",
+    "mixing_bowl.n.01_2"
+   ],
+   "objects": [
+    "leek_207",
+    "mixing_bowl_223"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(leek.n.02_2,mixing_bowl.n.01_3)",
+   "pred": "inside",
+   "args": [
+    "leek.n.02_2",
+    "mixing_bowl.n.01_3"
+   ],
+   "objects": [
+    "leek_207",
+    "mixing_bowl_222"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(broccoli.n.02_1,mixing_bowl.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "broccoli.n.02_1",
+    "mixing_bowl.n.01_1"
+   ],
+   "objects": [
+    "broccoli_210",
+    "mixing_bowl_224"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(broccoli.n.02_1,mixing_bowl.n.01_2)",
+   "pred": "inside",
+   "args": [
+    "broccoli.n.02_1",
+    "mixing_bowl.n.01_2"
+   ],
+   "objects": [
+    "broccoli_210",
+    "mixing_bowl_223"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(broccoli.n.02_1,mixing_bowl.n.01_3)",
+   "pred": "inside",
+   "args": [
+    "broccoli.n.02_1",
+    "mixing_bowl.n.01_3"
+   ],
+   "objects": [
+    "broccoli_210",
+    "mixing_bowl_222"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(broccoli.n.02_2,mixing_bowl.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "broccoli.n.02_2",
+    "mixing_bowl.n.01_1"
+   ],
+   "objects": [
+    "broccoli_209",
+    "mixing_bowl_224"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(broccoli.n.02_2,mixing_bowl.n.01_2)",
+   "pred": "inside",
+   "args": [
+    "broccoli.n.02_2",
+    "mixing_bowl.n.01_2"
+   ],
+   "objects": [
+    "broccoli_209",
+    "mixing_bowl_223"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(broccoli.n.02_2,mixing_bowl.n.01_3)",
+   "pred": "inside",
+   "args": [
+    "broccoli.n.02_2",
+    "mixing_bowl.n.01_3"
+   ],
+   "objects": [
+    "broccoli_209",
+    "mixing_bowl_222"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(sweet_corn.n.02_1,mixing_bowl.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "sweet_corn.n.02_1",
+    "mixing_bowl.n.01_1"
+   ],
+   "objects": [
+    "sweet_corn_213",
+    "mixing_bowl_224"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(sweet_corn.n.02_1,mixing_bowl.n.01_2)",
+   "pred": "inside",
+   "args": [
+    "sweet_corn.n.02_1",
+    "mixing_bowl.n.01_2"
+   ],
+   "objects": [
+    "sweet_corn_213",
+    "mixing_bowl_223"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(sweet_corn.n.02_1,mixing_bowl.n.01_3)",
+   "pred": "inside",
+   "args": [
+    "sweet_corn.n.02_1",
+    "mixing_bowl.n.01_3"
+   ],
+   "objects": [
+    "sweet_corn_213",
+    "mixing_bowl_222"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(sweet_corn.n.02_2,mixing_bowl.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "sweet_corn.n.02_2",
+    "mixing_bowl.n.01_1"
+   ],
+   "objects": [
+    "sweet_corn_212",
+    "mixing_bowl_224"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(sweet_corn.n.02_2,mixing_bowl.n.01_2)",
+   "pred": "inside",
+   "args": [
+    "sweet_corn.n.02_2",
+    "mixing_bowl.n.01_2"
+   ],
+   "objects": [
+    "sweet_corn_212",
+    "mixing_bowl_223"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(sweet_corn.n.02_2,mixing_bowl.n.01_3)",
+   "pred": "inside",
+   "args": [
+    "sweet_corn.n.02_2",
+    "mixing_bowl.n.01_3"
+   ],
+   "objects": [
+    "sweet_corn_212",
+    "mixing_bowl_222"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(sweet_corn.n.02_3,mixing_bowl.n.01_1)",
+   "pred": "inside",
+   "args": [
+    "sweet_corn.n.02_3",
+    "mixing_bowl.n.01_1"
+   ],
+   "objects": [
+    "sweet_corn_211",
+    "mixing_bowl_224"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(sweet_corn.n.02_3,mixing_bowl.n.01_2)",
+   "pred": "inside",
+   "args": [
+    "sweet_corn.n.02_3",
+    "mixing_bowl.n.01_2"
+   ],
+   "objects": [
+    "sweet_corn_211",
+    "mixing_bowl_223"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "inside(sweet_corn.n.02_3,mixing_bowl.n.01_3)",
+   "pred": "inside",
+   "args": [
+    "sweet_corn.n.02_3",
+    "mixing_bowl.n.01_3"
+   ],
+   "objects": [
+    "sweet_corn_211",
+    "mixing_bowl_222"
+   ],
+   "status": "ok"
+  }
+ ],
+ "pose_objects": {
+  "mixing_bowl.n.01_1": {
+   "name": "mixing_bowl_224",
+   "category": "mixing_bowl",
+   "model": "bsgybx",
+   "scale": [
+    1.50379,
+    1.4878,
+    1.44965
+   ],
+   "joint_limits": {}
+  },
+  "mixing_bowl.n.01_2": {
+   "name": "mixing_bowl_223",
+   "category": "mixing_bowl",
+   "model": "bsgybx",
+   "scale": [
+    1.50379,
+    1.4878,
+    1.44965
+   ],
+   "joint_limits": {}
+  },
+  "mixing_bowl.n.01_3": {
+   "name": "mixing_bowl_222",
+   "category": "mixing_bowl",
+   "model": "bsgybx",
+   "scale": [
+    1.50379,
+    1.4878,
+    1.44965
+   ],
+   "joint_limits": {}
+  },
+  "bok_choy.n.02_1": {
+   "name": "bok_choy_219",
+   "category": "bok_choy",
+   "model": "bbvcji",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  },
+  "bok_choy.n.02_2": {
+   "name": "bok_choy_218",
+   "category": "bok_choy",
+   "model": "bbvcji",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  },
+  "bok_choy.n.02_3": {
+   "name": "bok_choy_217",
+   "category": "bok_choy",
+   "model": "bbvcji",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  },
+  "vidalia_onion.n.01_1": {
+   "name": "vidalia_onion_216",
+   "category": "vidalia_onion",
+   "model": "buyxll",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  },
+  "vidalia_onion.n.01_2": {
+   "name": "vidalia_onion_215",
+   "category": "vidalia_onion",
+   "model": "buyxll",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  },
+  "vidalia_onion.n.01_3": {
+   "name": "vidalia_onion_214",
+   "category": "vidalia_onion",
+   "model": "buyxll",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  },
+  "leek.n.02_1": {
+   "name": "leek_208",
+   "category": "leek",
+   "model": "fyihsq",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  },
+  "leek.n.02_2": {
+   "name": "leek_207",
+   "category": "leek",
+   "model": "fyihsq",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  },
+  "broccoli.n.02_1": {
+   "name": "broccoli_210",
+   "category": "broccoli",
+   "model": "wsxavx",
+   "scale": [
+    3.09417,
+    3.10015,
+    2.74485
+   ],
+   "joint_limits": {}
+  },
+  "broccoli.n.02_2": {
+   "name": "broccoli_209",
+   "category": "broccoli",
+   "model": "wsxavx",
+   "scale": [
+    3.09417,
+    3.10015,
+    2.74485
+   ],
+   "joint_limits": {}
+  },
+  "sweet_corn.n.02_1": {
+   "name": "sweet_corn_213",
+   "category": "sweet_corn",
+   "model": "qtesku",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  },
+  "sweet_corn.n.02_2": {
+   "name": "sweet_corn_212",
+   "category": "sweet_corn",
+   "model": "qtesku",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  },
+  "sweet_corn.n.02_3": {
+   "name": "sweet_corn_211",
+   "category": "sweet_corn",
+   "model": "qtesku",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "joint_limits": {}
+  }
+ },
+ "cameras": {
+  "head": {
+   "obs_key": "robot_r1::robot_r1:zed_link:Camera:0::rgb",
+   "image_height": 720.0,
+   "image_width": 720.0,
+   "horizontal_aperture": 40.0,
+   "focal_length": 17.0,
+   "K": [
+    306.00001,
+    0.0,
+    360.0,
+    0.0,
+    306.00001,
+    360.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "cameraProjection": [
+    0.85000002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.85000002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0
+   ],
+   "renderProductResolution": [
+    720.0,
+    720.0
+   ]
+  },
+  "left_wrist": {
+   "obs_key": "robot_r1::robot_r1:left_realsense_link:Camera:0::rgb",
+   "image_height": 480.0,
+   "image_width": 480.0,
+   "horizontal_aperture": 20.9950008392334,
+   "focal_length": 17.0,
+   "K": [
+    388.66395,
+    0.0,
+    240.0,
+    0.0,
+    388.66395,
+    240.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "cameraProjection": [
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0
+   ],
+   "renderProductResolution": [
+    480.0,
+    480.0
+   ]
+  },
+  "right_wrist": {
+   "obs_key": "robot_r1::robot_r1:right_realsense_link:Camera:0::rgb",
+   "image_height": 480.0,
+   "image_width": 480.0,
+   "horizontal_aperture": 20.9950008392334,
+   "focal_length": 17.0,
+   "K": [
+    388.66395,
+    0.0,
+    240.0,
+    0.0,
+    388.66395,
+    240.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "cameraProjection": [
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.61943311,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    0.001,
+    0.0
+   ],
+   "renderProductResolution": [
+    480.0,
+    480.0
+   ]
+  }
+ },
+ "goal_conditions": {
+  "n_options": 27,
+  "option0": [
+   [
+    [
+     [
+      "inside",
+      "bok_choy.n.02_2",
+      "mixing_bowl.n.01_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "bok_choy.n.02_3",
+      "mixing_bowl.n.01_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "bok_choy.n.02_1",
+      "mixing_bowl.n.01_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "vidalia_onion.n.01_1",
+      "mixing_bowl.n.01_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "vidalia_onion.n.01_2",
+      "mixing_bowl.n.01_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "vidalia_onion.n.01_3",
+      "mixing_bowl.n.01_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "leek.n.02_2",
+      "mixing_bowl.n.01_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "leek.n.02_1",
+      "mixing_bowl.n.01_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "broccoli.n.02_1",
+      "mixing_bowl.n.01_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "broccoli.n.02_2",
+      "mixing_bowl.n.01_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "sweet_corn.n.02_3",
+      "mixing_bowl.n.01_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "sweet_corn.n.02_1",
+      "mixing_bowl.n.01_1"
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      "inside",
+      "sweet_corn.n.02_2",
+      "mixing_bowl.n.01_1"
+     ]
+    ]
+   ]
+  ]
+ },
+ "server_metadata": null,
+ "robot": "robot_r1"
+}

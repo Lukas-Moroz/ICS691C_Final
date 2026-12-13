@@ -1,0 +1,419 @@
+{
+ "_doc": "Grounded BDDL atoms logged every SHADOW_STATE_EVERY steps by shadow_logger.py. Names are BDDL instance names (keys of env.task.object_scope; the same keys as the task-instance tro_state JSON). '*' globs expand over the scope. Every scope object that has an Open or ToggledOn state is ALSO logged automatically (auto_unary). Unknown/unevaluable = null, never false. pose_objects get world pose + AABB at every frame step so crops can be projected offline.",
+ "boxing_food_after_dinner": {
+  "unary": {
+   "open": [
+    "electric_refrigerator.n.01_1",
+    "cabinet.n.01_1"
+   ]
+  },
+  "binary": {
+   "inside": [
+    [
+     "tupperware.n.01_1",
+     "electric_refrigerator.n.01_1"
+    ],
+    [
+     "tupperware.n.01_1",
+     "cabinet.n.01_1"
+    ],
+    [
+     "taco.n.02_*",
+     "tupperware.n.01_1"
+    ]
+   ],
+   "ontop": [
+    [
+     "plate.n.04_*",
+     "sink.n.01_1"
+    ]
+   ]
+  },
+  "pose_objects": [
+   "electric_refrigerator.n.01_1",
+   "cabinet.n.01_1",
+   "tupperware.n.01_1"
+  ]
+ },
+ "clearing_food_from_table_into_fridge": {
+  "unary": {
+   "open": [
+    "electric_refrigerator.n.01_1"
+   ]
+  },
+  "binary": {
+   "inside": [
+    [
+     "tupperware.n.01_*",
+     "electric_refrigerator.n.01_1"
+    ],
+    [
+     "half__chicken.n.01_1",
+     "tupperware.n.01_*"
+    ],
+    [
+     "half__apple_pie.n.01_1",
+     "tupperware.n.01_*"
+    ]
+   ]
+  },
+  "pose_objects": [
+   "electric_refrigerator.n.01_1",
+   "tupperware.n.01_*"
+  ]
+ },
+ "putting_dishes_away_after_cleaning": {
+  "unary": {
+   "open": [
+    "cabinet.n.01_*"
+   ]
+  },
+  "binary": {
+   "inside": [
+    [
+     "plate.n.04_*",
+     "cabinet.n.01_*"
+    ]
+   ]
+  },
+  "pose_objects": [
+   "cabinet.n.01_*",
+   "plate.n.04_*"
+  ]
+ },
+ "picking_up_trash": {
+  "unary": {},
+  "binary": {
+   "inside": [
+    [
+     "can__of__soda.n.01_*",
+     "ashcan.n.01_1"
+    ]
+   ]
+  },
+  "pose_objects": [
+   "ashcan.n.01_1",
+   "can__of__soda.n.01_*"
+  ]
+ },
+ "turning_on_radio": {
+  "unary": {
+   "toggled_on": [
+    "radio_receiver.n.01_1"
+   ]
+  },
+  "binary": {},
+  "pose_objects": [
+   "radio_receiver.n.01_1"
+  ]
+ },
+ "preparing_lunch_box": {
+  "unary": {
+   "open": [
+    "electric_refrigerator.n.01_1"
+   ]
+  },
+  "binary": {
+   "inside": [
+    [
+     "half__apple.n.01_*",
+     "packing_box.n.02_1"
+    ],
+    [
+     "club_sandwich.n.01_1",
+     "packing_box.n.02_1"
+    ],
+    [
+     "chocolate_chip_cookie.n.01_1",
+     "packing_box.n.02_1"
+    ],
+    [
+     "bottle__of__tea.n.01_1",
+     "packing_box.n.02_1"
+    ]
+   ]
+  },
+  "pose_objects": [
+   "packing_box.n.02_1",
+   "electric_refrigerator.n.01_1",
+   "half__apple.n.01_*",
+   "club_sandwich.n.01_1",
+   "chocolate_chip_cookie.n.01_1",
+   "bottle__of__tea.n.01_1"
+  ]
+ },
+ "picking_up_toys": {
+  "unary": {},
+  "binary": {
+   "inside": [
+    [
+     "jigsaw_puzzle.n.01_*",
+     "toy_box.n.01_*"
+    ],
+    [
+     "board_game.n.01_*",
+     "toy_box.n.01_*"
+    ],
+    [
+     "tennis_ball.n.01_*",
+     "toy_box.n.01_*"
+    ]
+   ]
+  },
+  "pose_objects": [
+   "toy_box.n.01_*",
+   "jigsaw_puzzle.n.01_*",
+   "board_game.n.01_*",
+   "tennis_ball.n.01_*"
+  ]
+ },
+ "boxing_books_up_for_storage": {
+  "unary": {},
+  "binary": {
+   "inside": [
+    [
+     "book.n.02_*",
+     "box.n.01_1"
+    ]
+   ]
+  },
+  "pose_objects": [
+   "box.n.01_1",
+   "book.n.02_*"
+  ]
+ },
+ "collecting_childrens_toys": {
+  "unary": {},
+  "binary": {
+   "inside": [
+    [
+     "die.n.01_*",
+     "bookcase.n.01_*"
+    ],
+    [
+     "teddy.n.01_*",
+     "bookcase.n.01_*"
+    ],
+    [
+     "board_game.n.01_*",
+     "bookcase.n.01_*"
+    ],
+    [
+     "train_set.n.01_*",
+     "bookcase.n.01_*"
+    ]
+   ]
+  },
+  "pose_objects": [
+   "bookcase.n.01_*",
+   "die.n.01_*",
+   "teddy.n.01_*",
+   "board_game.n.01_*",
+   "train_set.n.01_*"
+  ]
+ },
+ "storing_food": {
+  "unary": {},
+  "binary": {
+   "inside": [
+    [
+     "box__of__oatmeal.n.01_*",
+     "cabinet.n.01_*"
+    ],
+    [
+     "bag__of__chips.n.01_*",
+     "cabinet.n.01_*"
+    ],
+    [
+     "bottle__of__olive_oil.n.01_*",
+     "cabinet.n.01_*"
+    ],
+    [
+     "jar__of__sugar.n.01_*",
+     "cabinet.n.01_*"
+    ]
+   ]
+  },
+  "pose_objects": [
+   "cabinet.n.01_*",
+   "box__of__oatmeal.n.01_*",
+   "bag__of__chips.n.01_*",
+   "bottle__of__olive_oil.n.01_*",
+   "jar__of__sugar.n.01_*"
+  ]
+ },
+ "sorting_vegetables": {
+  "unary": {},
+  "binary": {
+   "inside": [
+    [
+     "bok_choy.n.02_*",
+     "mixing_bowl.n.01_*"
+    ],
+    [
+     "vidalia_onion.n.01_*",
+     "mixing_bowl.n.01_*"
+    ],
+    [
+     "leek.n.02_*",
+     "mixing_bowl.n.01_*"
+    ],
+    [
+     "broccoli.n.02_*",
+     "mixing_bowl.n.01_*"
+    ],
+    [
+     "sweet_corn.n.02_*",
+     "mixing_bowl.n.01_*"
+    ]
+   ]
+  },
+  "pose_objects": [
+   "mixing_bowl.n.01_*",
+   "bok_choy.n.02_*",
+   "vidalia_onion.n.01_*",
+   "leek.n.02_*",
+   "broccoli.n.02_*",
+   "sweet_corn.n.02_*"
+  ]
+ },
+ "assembling_gift_baskets": {
+  "unary": {},
+  "binary": {
+   "inside": [
+    [
+     "candle.n.01_*",
+     "wicker_basket.n.01_*"
+    ],
+    [
+     "swiss_cheese.n.01_*",
+     "wicker_basket.n.01_*"
+    ],
+    [
+     "butter_cookie.n.01_*",
+     "wicker_basket.n.01_*"
+    ],
+    [
+     "bow.n.08_*",
+     "wicker_basket.n.01_*"
+    ]
+   ]
+  },
+  "pose_objects": [
+   "wicker_basket.n.01_*",
+   "candle.n.01_*",
+   "swiss_cheese.n.01_*",
+   "butter_cookie.n.01_*",
+   "bow.n.08_*"
+  ]
+ },
+ "carrying_in_groceries": {
+  "unary": {
+   "open": [
+    "car.n.01_1",
+    "electric_refrigerator.n.01_*"
+   ]
+  },
+  "binary": {
+   "inside": [
+    [
+     "beefsteak_tomato.n.01_1",
+     "electric_refrigerator.n.01_*"
+    ],
+    [
+     "carton__of__milk.n.01_1",
+     "electric_refrigerator.n.01_*"
+    ]
+   ]
+  },
+  "pose_objects": [
+   "electric_refrigerator.n.01_*",
+   "car.n.01_1",
+   "beefsteak_tomato.n.01_1",
+   "carton__of__milk.n.01_1"
+  ]
+ },
+ "loading_the_car": {
+  "unary": {
+   "open": [
+    "car.n.01_1"
+   ]
+  },
+  "binary": {
+   "inside": [
+    [
+     "container.n.01_1",
+     "car.n.01_1"
+    ],
+    [
+     "digital_camera.n.01_1",
+     "container.n.01_1"
+    ],
+    [
+     "tennis_racket.n.01_1",
+     "car.n.01_1"
+    ]
+   ]
+  },
+  "pose_objects": [
+   "car.n.01_1",
+   "container.n.01_1",
+   "digital_camera.n.01_1",
+   "tennis_racket.n.01_1"
+  ]
+ },
+ "can_meat": {
+  "unary": {
+   "open": [
+    "hinged_jar.n.01_*",
+    "cabinet.n.01_1"
+   ]
+  },
+  "binary": {
+   "inside": [
+    [
+     "hinged_jar.n.01_*",
+     "cabinet.n.01_1"
+    ],
+    [
+     "bratwurst.n.01_*",
+     "hinged_jar.n.01_*"
+    ]
+   ]
+  },
+  "pose_objects": [
+   "cabinet.n.01_1",
+   "hinged_jar.n.01_*",
+   "bratwurst.n.01_*"
+  ]
+ },
+ "rearranging_kitchen_furniture": {
+  "unary": {
+   "open": [
+    "cabinet.n.01_*"
+   ]
+  },
+  "binary": {
+   "inside": [
+    [
+     "toaster.n.02_1",
+     "cabinet.n.01_*"
+    ],
+    [
+     "food_processor.n.01_1",
+     "cabinet.n.01_*"
+    ],
+    [
+     "french_press.n.01_1",
+     "cabinet.n.01_*"
+    ]
+   ]
+  },
+  "pose_objects": [
+   "cabinet.n.01_*",
+   "toaster.n.02_1",
+   "food_processor.n.01_1",
+   "french_press.n.01_1"
+  ]
+ }
+}

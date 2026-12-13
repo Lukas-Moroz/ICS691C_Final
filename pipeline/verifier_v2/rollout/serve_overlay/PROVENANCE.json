@@ -1,0 +1,16 @@
+{
+ "team_task_mapping": "/mnt/lustre/koa/scratch/lmoroz/og/pi05/openpi-comet-b1k/scripts/task_mapping.json",
+ "team_sha256": "1b52d9fce8f4cf8bff06114c1d153d2ae6002f8c7b22ba07aba947b9984ada72",
+ "prompt_table": "/mnt/lustre/koa/scratch/lmoroz/og/src/challenge_experiments/quest_teleop/task_prompts.json",
+ "prompt_table_sha256": "2af21939ed16de9813db3f5e59236a8b58c9087c545c82acb12d24715a823373",
+ "n_team_entries": 50,
+ "added": {
+  "boxing_food_after_dinner": {
+   "task_index": 67,
+   "task": "After dinner, take the tupperware from the cabinet, put both tacos from the plates into it, put the tupperware in the refrigerator and close it, and put the two plates in the sink.",
+   "skill": [],
+   "_note": "added by verifier_v2/rollout/make_serve_overlay.py; NOT a pi0.5 training task"
+  }
+ },
+ "overlay_sha256": "ae8c8641eeaa7c823d8bc8d432cb5827fc174000d78ccf9fabde50bed7dd7bae"
+}

@@ -1,0 +1,7 @@
+# Analysis tier (scripts/reproduce.sh): regenerates every table, figure and number in the report on a laptop.
+# Verified with Python 3.11/3.12. The cluster tier (pipeline/) ran inside the BEHAVIOR-1K container;
+# see pipeline/requirements-cluster.txt.
+numpy==1.26.4
+pandas==2.3.3
+pyarrow==22.0.0
+matplotlib==3.9.2
