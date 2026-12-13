@@ -2,7 +2,7 @@
 
 Grid: 20 configurations per encoder (4 linear + 16 MLP), each fitted on 32 leave-one-task-out folds of the 32-task development pool = 640 fits per encoder, 1280 in total.
 Fixed: AdamW, learning rate 0.001, batch size 256, seed 0, class-weighted binary cross-entropy (pos_weight = negatives/positives), constant learning rate.
-Objective: macro mean over predicates of the mean per-fold balanced accuracy, where each held-out task's threshold is chosen on the out-of-fold predictions of the other tasks only. Ties within 0.005 go to higher macro AUROC, then to the simpler model.
+Objective: macro mean over predicates of the mean per-fold balanced accuracy, where each held-out task's threshold is chosen on the out-of-fold predictions of the other tasks only. Predicates with no held-out fold that has both classes in test and calibration rows (`frozen`, `under`) do not enter the mean. Ties within 0.005 go to higher macro AUROC, then to the simpler model.
 
 | Hyperparameter | Values explored | Scale | Selected (so400m) | Selected (base) |
 |---|---|---|---|---|

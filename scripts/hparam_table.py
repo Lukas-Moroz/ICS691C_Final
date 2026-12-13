@@ -74,7 +74,8 @@ def main():
           f"Fixed: AdamW, learning rate {FIXED['lr']:g}, batch size {FIXED['batch_size']}, seed {FIXED['seed']}, "
           "class-weighted binary cross-entropy (pos_weight = negatives/positives), constant learning rate.",
           "Objective: macro mean over predicates of the mean per-fold balanced accuracy, where each held-out task's "
-          "threshold is chosen on the out-of-fold predictions of the other tasks only. "
+          "threshold is chosen on the out-of-fold predictions of the other tasks only. Predicates with no held-out "
+          "fold that has both classes in test and calibration rows (`frozen`, `under`) do not enter the mean. "
           f"Ties within {TIE_EPS} go to higher macro AUROC, then to the simpler model.", "",
           "| Hyperparameter | Values explored | Scale | Selected (so400m) | Selected (base) |",
           "|---|---|---|---|---|"]
